@@ -1,0 +1,10 @@
+Bem vindo a pagina de Ajuda
+aqui esta representado os principais comandos
+
+adicionar -> Adiciona os temas na lista
+sortear -> Sortea um item da lista
+ultimo -> Visualiza o ultimo item sorteado
+sair -> Finaliza o programa
+ajuda -> Visualiza os comandos e explicações
+imprimir lista -> Mostra todos os itens salvos na lista
+pesquisar item -> Informa se o item se encontra na lista
